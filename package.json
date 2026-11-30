@@ -1,0 +1,43 @@
+{
+  "name": "asc740-ias12-deferred-tax-etr-cli",
+  "version": "1.0.0",
+  "description": "Zero-dependency, 100% offline Node.js CLI & ESM library for ASC 740 & IAS 12 income tax provision: Schedule M-1/M-3, FBOS blended rate, TCJA 80% NOL cap, IRC §163(j), DTA/DTL rollforward, ASC 805 PPA Goodwill DTL, 4-sources Valuation Allowance, FIN 48 UTP, RTP true-up, ASU 2023-09 disaggregation, and exact $0.00-balanced ETR bridge & GL JEs.",
+  "type": "module",
+  "main": "src/index.mjs",
+  "exports": {
+    ".": "./src/index.mjs",
+    "./engine": "./src/engine.mjs",
+    "./presets": "./src/presets.mjs",
+    "./formatters": "./src/formatters.mjs"
+  },
+  "bin": {
+    "asc740-tax": "./bin/cli.mjs"
+  },
+  "scripts": {
+    "test": "node --test"
+  },
+  "keywords": [
+    "asc-740",
+    "ias-12",
+    "deferred-tax",
+    "etr",
+    "tax-provision",
+    "asu-2023-09",
+    "fin-48",
+    "accounting",
+    "cli",
+    "nodejs",
+    "local-first",
+    "zero-dependency"
+  ],
+  "author": "hanzili",
+  "license": "MIT",
+  "engines": {
+    "node": ">=18.0.0"
+  },
+  "homepage": "https://asc740.hanzilla.co",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/hanzili/asc740-ias12-deferred-tax-etr-cli.git"
+  }
+}

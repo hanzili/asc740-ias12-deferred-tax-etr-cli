@@ -1,0 +1,168 @@
+{
+  "preset": "mfg_ccorp",
+  "label": "Profitable Manufacturing C-Corp (MACRS DTL + R&D Credit)",
+  "badge": "ASC 740 · US C-CORP",
+  "description": "$12.5M PBT profitable US manufacturer with MACRS accelerated depreciation DTL, §174 R&E capitalization DTA, §41 R&D credit, accrued bonus, ASC 842 lease gross-up, and FIN 48 R&D reserve.",
+  "config": {
+    "entityName": "Midwest Precision Components Corp.",
+    "fiscalYear": 2025,
+    "standard": "ASC_740",
+    "presetId": "mfg_ccorp",
+    "preTaxIncomeCents": 1250000000,
+    "foreignPreTaxIncomeCents": 0,
+    "foreignStatutoryRateBps": 0,
+    "federalRateBps": 2100,
+    "stateRateBps": 650,
+    "priorFederalRateBps": 2100,
+    "priorStateRateBps": 600,
+    "rdCreditSec41Cents": 42000000,
+    "otherCreditsCents": 5000000,
+    "openingNolCents": 0,
+    "applyTcja80PctNolCap": true,
+    "atiCents": 1680000000,
+    "businessInterestExpenseCents": 210000000,
+    "vaMode": "manual_pct",
+    "openingVaPctBps": 0,
+    "closingVaPctBps": 0,
+    "priorTwoYearsPbtCents": 2180000000,
+    "vaFutureTaxableIncomeCents": 1500000000,
+    "vaCarrybackCapacityCents": 0,
+    "vaTaxPlanningStrategiesCents": 0,
+    "rtpCurrentTaxTrueUpCents": -4500000,
+    "rtpDeferredTaxTrueUpCents": 2000000,
+    "cashTaxPaidFederalCents": 215000000,
+    "cashTaxPaidStateCents": 72000000,
+    "cashTaxPaidForeignCents": 0,
+    "estimatedTaxPaymentsMadeCents": 265000000
+  },
+  "permDiffs": [
+    {
+      "id": "perm_meals",
+      "label": "50% Meals & Entertainment Disallowance (§274(n))",
+      "code": "M-1 / M-3",
+      "amountCents": 14000000,
+      "category": "meals_50"
+    },
+    {
+      "id": "perm_penalties",
+      "label": "Nondeductible Regulatory Penalties & Fines (§162(f))",
+      "code": "M-1 / M-3",
+      "amountCents": 3500000,
+      "category": "penalties"
+    },
+    {
+      "id": "perm_muni",
+      "label": "Tax-Exempt Municipal Bond Interest (§103)",
+      "code": "M-1 / M-3",
+      "amountCents": -8500000,
+      "category": "muni_interest"
+    },
+    {
+      "id": "perm_officer_life",
+      "label": "Key-Person Officer Life Insurance Premiums (§264)",
+      "code": "M-1 / M-3",
+      "amountCents": 4000000,
+      "category": "officer_life"
+    },
+    {
+      "id": "perm_280c",
+      "label": "R&D Tax Credit §280C(c) Expense Addback",
+      "code": "Form 6765",
+      "amountCents": 42000000,
+      "category": "sec_280c"
+    }
+  ],
+  "tempDiffs": [
+    {
+      "id": "temp_macrs",
+      "label": "Fixed Assets — MACRS vs Book SL Depreciation (DTL)",
+      "category": "fixed_assets",
+      "openingBasisDiffCents": -620000000,
+      "cyActivityCents": -145000000,
+      "ppaOrOciBasisAdjCents": 0,
+      "indefiniteLived": false
+    },
+    {
+      "id": "temp_sec174",
+      "label": "IRC §174 R&E Capitalization & 5-Yr Amortization (DTA)",
+      "category": "sec174",
+      "openingBasisDiffCents": 240000000,
+      "cyActivityCents": 95000000,
+      "ppaOrOciBasisAdjCents": 0,
+      "indefiniteLived": false
+    },
+    {
+      "id": "temp_bad_debt",
+      "label": "Allowance for Credit Losses / Bad Debt (CECL DTA)",
+      "category": "accruals",
+      "openingBasisDiffCents": 48000000,
+      "cyActivityCents": 12000000,
+      "ppaOrOciBasisAdjCents": 0,
+      "indefiniteLived": false
+    },
+    {
+      "id": "temp_bonus",
+      "label": "Accrued Bonus > 2.5 Months (§404(a)(11) DTA)",
+      "category": "accruals",
+      "openingBasisDiffCents": 85000000,
+      "cyActivityCents": 18000000,
+      "ppaOrOciBasisAdjCents": 0,
+      "indefiniteLived": false
+    },
+    {
+      "id": "temp_warranty",
+      "label": "Product Warranty Reserve (§461(h) Economic Perf. DTA)",
+      "category": "accruals",
+      "openingBasisDiffCents": 65000000,
+      "cyActivityCents": 10000000,
+      "ppaOrOciBasisAdjCents": 0,
+      "indefiniteLived": false
+    },
+    {
+      "id": "temp_asc842_rou",
+      "label": "ASC 842 Operating Lease ROU Asset (Gross DTL)",
+      "category": "leases",
+      "openingBasisDiffCents": -310000000,
+      "cyActivityCents": 42000000,
+      "ppaOrOciBasisAdjCents": 0,
+      "indefiniteLived": false
+    },
+    {
+      "id": "temp_asc842_liab",
+      "label": "ASC 842 Operating Lease Liability (Gross DTA)",
+      "category": "leases",
+      "openingBasisDiffCents": 335000000,
+      "cyActivityCents": -40000000,
+      "ppaOrOciBasisAdjCents": 0,
+      "indefiniteLived": false
+    }
+  ],
+  "utpPositions": [
+    {
+      "id": "utp_rd_credit",
+      "label": "IRC §41 R&D Credit Qualifying Activity Documentation",
+      "jurisdiction": "Federal",
+      "grossBenefitCents": 42000000,
+      "openingUtbCents": 8400000,
+      "mltnProbabilityPct": 75,
+      "largestSettlementBenefitCents": 31500000,
+      "lapseOrSettlementCents": 0,
+      "interestRateBps": 800,
+      "penaltyRateBps": 0,
+      "yearsAccrued": 1
+    },
+    {
+      "id": "utp_state_nexus",
+      "label": "Multi-State Sales Factor Throwback / Nexus Apportionment",
+      "jurisdiction": "State",
+      "grossBenefitCents": 12000000,
+      "openingUtbCents": 6000000,
+      "mltnProbabilityPct": 40,
+      "largestSettlementBenefitCents": 0,
+      "lapseOrSettlementCents": 3000000,
+      "interestRateBps": 700,
+      "penaltyRateBps": 1000,
+      "yearsAccrued": 1.5
+    }
+  ]
+}

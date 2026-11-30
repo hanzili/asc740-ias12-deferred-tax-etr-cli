@@ -1,0 +1,114 @@
+{
+  "preset": "multinational_ias12",
+  "label": "Multinational IAS 12 Group (Multi-Jurisdiction Rate Bridge)",
+  "badge": "IAS 12 · IFRS GROUP",
+  "description": "IFRS multinational group with US parent ($18M PBT at 21%+5%) and European/UK subsidiaries ($14M PBT at 25.0% substantively enacted rate), enacted tax rate remeasurement, and ASU 2023-09 / IAS 12 cross-border disaggregation.",
+  "config": {
+    "entityName": "EuroAtlantic Industrial Holdings PLC",
+    "fiscalYear": 2025,
+    "standard": "IAS_12",
+    "presetId": "multinational_ias12",
+    "preTaxIncomeCents": 1800000000,
+    "foreignPreTaxIncomeCents": 1400000000,
+    "foreignStatutoryRateBps": 2500,
+    "federalRateBps": 2100,
+    "stateRateBps": 500,
+    "priorFederalRateBps": 2100,
+    "priorStateRateBps": 550,
+    "rdCreditSec41Cents": 28000000,
+    "otherCreditsCents": 18000000,
+    "openingNolCents": 0,
+    "applyTcja80PctNolCap": true,
+    "atiCents": 2400000000,
+    "businessInterestExpenseCents": 310000000,
+    "vaMode": "manual_pct",
+    "openingVaPctBps": 0,
+    "closingVaPctBps": 0,
+    "priorTwoYearsPbtCents": 5800000000,
+    "vaFutureTaxableIncomeCents": 3000000000,
+    "vaCarrybackCapacityCents": 0,
+    "vaTaxPlanningStrategiesCents": 0,
+    "rtpCurrentTaxTrueUpCents": 6500000,
+    "rtpDeferredTaxTrueUpCents": -3500000,
+    "cashTaxPaidFederalCents": 345000000,
+    "cashTaxPaidStateCents": 88000000,
+    "cashTaxPaidForeignCents": 340000000,
+    "estimatedTaxPaymentsMadeCents": 720000000
+  },
+  "permDiffs": [
+    {
+      "id": "ias_162m",
+      "label": "Excess Executive Compensation Disallowance (§162(m))",
+      "code": "M-3",
+      "amountCents": 65000000,
+      "category": "sec_162m"
+    },
+    {
+      "id": "ias_meals",
+      "label": "Nondeductible Entertainment & Hospitality",
+      "code": "IAS 12.81(c)",
+      "amountCents": 22000000,
+      "category": "meals_50"
+    },
+    {
+      "id": "ias_muni",
+      "label": "Participation Exemption / Nontaxable Dividend Income",
+      "code": "IAS 12.81(c)",
+      "amountCents": -45000000,
+      "category": "muni_interest"
+    }
+  ],
+  "tempDiffs": [
+    {
+      "id": "ias_ppe",
+      "label": "PP&E Accelerated Tax Depreciation vs IFRS Carrying Value (DTL)",
+      "category": "fixed_assets",
+      "openingBasisDiffCents": -1150000000,
+      "cyActivityCents": -185000000,
+      "ppaOrOciBasisAdjCents": 0,
+      "indefiniteLived": false
+    },
+    {
+      "id": "ias_ifrs16_rou",
+      "label": "IFRS 16 / ASC 842 Right-of-Use Asset (Gross DTL — IAS 12.22A)",
+      "category": "leases",
+      "openingBasisDiffCents": -480000000,
+      "cyActivityCents": 60000000,
+      "ppaOrOciBasisAdjCents": 0,
+      "indefiniteLived": false
+    },
+    {
+      "id": "ias_ifrs16_liab",
+      "label": "IFRS 16 / ASC 842 Lease Liability (Gross DTA — IAS 12.22A)",
+      "category": "leases",
+      "openingBasisDiffCents": 515000000,
+      "cyActivityCents": -55000000,
+      "ppaOrOciBasisAdjCents": 0,
+      "indefiniteLived": false
+    },
+    {
+      "id": "ias_provisions",
+      "label": "IAS 37 Restructuring & Warranty Provisions (DTA)",
+      "category": "accruals",
+      "openingBasisDiffCents": 190000000,
+      "cyActivityCents": 45000000,
+      "ppaOrOciBasisAdjCents": 0,
+      "indefiniteLived": false
+    }
+  ],
+  "utpPositions": [
+    {
+      "id": "utp_tp_482",
+      "label": "Cross-Border Transfer Pricing Markup (§482 / IFRIC 23)",
+      "jurisdiction": "Foreign",
+      "grossBenefitCents": 90000000,
+      "openingUtbCents": 22000000,
+      "mltnProbabilityPct": 65,
+      "largestSettlementBenefitCents": 63000000,
+      "lapseOrSettlementCents": 0,
+      "interestRateBps": 600,
+      "penaltyRateBps": 0,
+      "yearsAccrued": 1
+    }
+  ]
+}

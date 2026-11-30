@@ -1,0 +1,123 @@
+{
+  "preset": "saas_growth",
+  "label": "SaaS Growth Corp (NOL + §174 + Valuation Allowance)",
+  "badge": "ASC 740 · FULL / PARTIAL VA",
+  "description": "Venture-backed B2B SaaS company with 3-year cumulative GAAP loss, heavy IRC §174 software R&E capitalization creating taxable income despite GAAP loss, TCJA 80% NOL cap, and 4-sources Valuation Allowance.",
+  "config": {
+    "entityName": "CloudPulse Analytics Inc.",
+    "fiscalYear": 2025,
+    "standard": "ASC_740",
+    "presetId": "saas_growth",
+    "preTaxIncomeCents": -420000000,
+    "foreignPreTaxIncomeCents": 0,
+    "foreignStatutoryRateBps": 0,
+    "federalRateBps": 2100,
+    "stateRateBps": 884,
+    "priorFederalRateBps": 2100,
+    "priorStateRateBps": 884,
+    "rdCreditSec41Cents": 38000000,
+    "otherCreditsCents": 0,
+    "openingNolCents": 1850000000,
+    "applyTcja80PctNolCap": true,
+    "atiCents": -250000000,
+    "businessInterestExpenseCents": 45000000,
+    "vaMode": "four_sources",
+    "openingVaPctBps": 9200,
+    "closingVaPctBps": 10000,
+    "priorTwoYearsPbtCents": -1140000000,
+    "vaFutureTaxableIncomeCents": 0,
+    "vaCarrybackCapacityCents": 0,
+    "vaTaxPlanningStrategiesCents": 0,
+    "rtpCurrentTaxTrueUpCents": 0,
+    "rtpDeferredTaxTrueUpCents": 0,
+    "cashTaxPaidFederalCents": 9800000,
+    "cashTaxPaidStateCents": 4200000,
+    "cashTaxPaidForeignCents": 0,
+    "estimatedTaxPaymentsMadeCents": 14000000
+  },
+  "permDiffs": [
+    {
+      "id": "saas_iso",
+      "label": "ASC 718 ISO Stock-Based Compensation Disallowed (§421)",
+      "code": "M-3",
+      "amountCents": 95000000,
+      "category": "sbc_shortfall"
+    },
+    {
+      "id": "saas_meals",
+      "label": "50% Meals & Customer Events (§274(n))",
+      "code": "M-1",
+      "amountCents": 8000000,
+      "category": "meals_50"
+    },
+    {
+      "id": "saas_280c",
+      "label": "§280C(c) R&D Credit Addback",
+      "code": "Form 6765",
+      "amountCents": 38000000,
+      "category": "sec_280c"
+    }
+  ],
+  "tempDiffs": [
+    {
+      "id": "saas_174",
+      "label": "IRC §174 Software R&E 5-Yr Capitalization (DTA)",
+      "category": "sec174",
+      "openingBasisDiffCents": 820000000,
+      "cyActivityCents": 540000000,
+      "ppaOrOciBasisAdjCents": 0,
+      "indefiniteLived": false
+    },
+    {
+      "id": "saas_defrev",
+      "label": "Deferred SaaS Subscription Revenue (§451(c) DTA)",
+      "category": "accruals",
+      "openingBasisDiffCents": 180000000,
+      "cyActivityCents": 65000000,
+      "ppaOrOciBasisAdjCents": 0,
+      "indefiniteLived": false
+    },
+    {
+      "id": "saas_163j",
+      "label": "IRC §163(j) 30% ATI Interest Disallowance Carryforward (DTA)",
+      "category": "sec163j",
+      "openingBasisDiffCents": 32000000,
+      "cyActivityCents": 45000000,
+      "ppaOrOciBasisAdjCents": 0,
+      "indefiniteLived": false
+    },
+    {
+      "id": "saas_macrs",
+      "label": "Servers & Cloud Hardware — MACRS vs Book SL (DTL)",
+      "category": "fixed_assets",
+      "openingBasisDiffCents": -95000000,
+      "cyActivityCents": -25000000,
+      "ppaOrOciBasisAdjCents": 0,
+      "indefiniteLived": false
+    },
+    {
+      "id": "saas_gw",
+      "label": "Tax-Deductible Goodwill Amortization (Indefinite-Lived Naked Credit DTL)",
+      "category": "intangibles_ppa",
+      "openingBasisDiffCents": -140000000,
+      "cyActivityCents": -20000000,
+      "ppaOrOciBasisAdjCents": 0,
+      "indefiniteLived": true
+    }
+  ],
+  "utpPositions": [
+    {
+      "id": "utp_saas_174",
+      "label": "Domestic vs Foreign §174 Contractor Sourcing (5-Yr vs 15-Yr)",
+      "jurisdiction": "Federal",
+      "grossBenefitCents": 24000000,
+      "openingUtbCents": 6000000,
+      "mltnProbabilityPct": 60,
+      "largestSettlementBenefitCents": 16000000,
+      "lapseOrSettlementCents": 0,
+      "interestRateBps": 800,
+      "penaltyRateBps": 0,
+      "yearsAccrued": 1
+    }
+  ]
+}

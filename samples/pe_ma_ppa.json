@@ -1,0 +1,116 @@
+{
+  "preset": "pe_ma_ppa",
+  "label": "PE-Backed M&A Purchase Accounting (ASC 805 DTL on Intangibles)",
+  "badge": "ASC 805 · PPA GOODWILL DTL",
+  "description": "Post-LBO platform acquisition with $18M customer relationship & technology intangible step-up creating a non-P&L ASC 805 DTL grossed up to Goodwill, plus §163(j) 30% ATI interest limitation DTA.",
+  "config": {
+    "entityName": "Apex MedTech Holdings Corp. (PE Platform)",
+    "fiscalYear": 2025,
+    "standard": "ASC_740",
+    "presetId": "pe_ma_ppa",
+    "preTaxIncomeCents": 680000000,
+    "foreignPreTaxIncomeCents": 0,
+    "foreignStatutoryRateBps": 0,
+    "federalRateBps": 2100,
+    "stateRateBps": 700,
+    "priorFederalRateBps": 2100,
+    "priorStateRateBps": 700,
+    "rdCreditSec41Cents": 15000000,
+    "otherCreditsCents": 0,
+    "openingNolCents": 220000000,
+    "applyTcja80PctNolCap": true,
+    "atiCents": 1450000000,
+    "businessInterestExpenseCents": 620000000,
+    "vaMode": "manual_pct",
+    "openingVaPctBps": 0,
+    "closingVaPctBps": 0,
+    "priorTwoYearsPbtCents": 980000000,
+    "vaFutureTaxableIncomeCents": 1200000000,
+    "vaCarrybackCapacityCents": 0,
+    "vaTaxPlanningStrategiesCents": 0,
+    "rtpCurrentTaxTrueUpCents": 0,
+    "rtpDeferredTaxTrueUpCents": 0,
+    "cashTaxPaidFederalCents": 118000000,
+    "cashTaxPaidStateCents": 46000000,
+    "cashTaxPaidForeignCents": 0,
+    "estimatedTaxPaymentsMadeCents": 160000000
+  },
+  "permDiffs": [
+    {
+      "id": "pe_tx_costs",
+      "label": "Nondeductible M&A Facilitative Transaction Costs (Reg. §1.263(a)-5)",
+      "code": "M-3",
+      "amountCents": 115000000,
+      "category": "other"
+    },
+    {
+      "id": "pe_meals",
+      "label": "50% Meals & Deal Diligence Dining (§274(n))",
+      "code": "M-1",
+      "amountCents": 6000000,
+      "category": "meals_50"
+    }
+  ],
+  "tempDiffs": [
+    {
+      "id": "pe_ppa_intangibles",
+      "label": "ASC 805 Acquired Customer & Tech Intangibles Step-Up (DTL → Goodwill)",
+      "category": "intangibles_ppa",
+      "openingBasisDiffCents": 0,
+      "cyActivityCents": 180000000,
+      "ppaOrOciBasisAdjCents": -1800000000,
+      "indefiniteLived": false
+    },
+    {
+      "id": "pe_ppa_trademark",
+      "label": "ASC 805 Indefinite-Lived Trade Name Step-Up (Indefinite DTL → Goodwill)",
+      "category": "intangibles_ppa",
+      "openingBasisDiffCents": 0,
+      "cyActivityCents": 0,
+      "ppaOrOciBasisAdjCents": -400000000,
+      "indefiniteLived": true
+    },
+    {
+      "id": "pe_163j",
+      "label": "IRC §163(j) 30% ATI LBO Interest Disallowance Carryforward (DTA)",
+      "category": "sec163j",
+      "openingBasisDiffCents": 60000000,
+      "cyActivityCents": 185000000,
+      "ppaOrOciBasisAdjCents": 0,
+      "indefiniteLived": false
+    },
+    {
+      "id": "pe_macrs",
+      "label": "MedTech Lab Equipment — MACRS vs Book SL (DTL)",
+      "category": "fixed_assets",
+      "openingBasisDiffCents": -190000000,
+      "cyActivityCents": -35000000,
+      "ppaOrOciBasisAdjCents": 0,
+      "indefiniteLived": false
+    },
+    {
+      "id": "pe_accruals",
+      "label": "Accrued Management Bonus & Deferred Revenue (DTA)",
+      "category": "accruals",
+      "openingBasisDiffCents": 90000000,
+      "cyActivityCents": 25000000,
+      "ppaOrOciBasisAdjCents": 0,
+      "indefiniteLived": false
+    }
+  ],
+  "utpPositions": [
+    {
+      "id": "utp_pe_263a",
+      "label": "Success-Based M&A Advisory Fee 70% Safe Harbor (Rev. Proc. 2011-29)",
+      "jurisdiction": "Federal",
+      "grossBenefitCents": 32000000,
+      "openingUtbCents": 0,
+      "mltnProbabilityPct": 70,
+      "largestSettlementBenefitCents": 24000000,
+      "lapseOrSettlementCents": 0,
+      "interestRateBps": 800,
+      "penaltyRateBps": 0,
+      "yearsAccrued": 0.5
+    }
+  ]
+}
